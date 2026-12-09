@@ -1,0 +1,19 @@
+{
+  "name": "frontier-imagegen-manual",
+  "version": "1.0.0",
+  "description": "frontier-imagegen の手動呼び出し版。自動では読み込まれず、/frontier-imagegen-manual:frontier-imagegen で呼んだときだけ使う",
+  "author": {
+    "name": "kongyo2",
+    "url": "https://github.com/kongyo2"
+  },
+  "homepage": "https://github.com/kongyo2/frontier-imagegen",
+  "repository": "https://github.com/kongyo2/frontier-imagegen",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "image-generation",
+    "image-editing",
+    "prompt-engineering",
+    "mcp"
+  ]
+}

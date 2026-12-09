@@ -1,0 +1,19 @@
+{
+  "name": "frontier-imagegen",
+  "description": "frontier-imagegen プラグインの配布用マーケットプレイス",
+  "owner": {
+    "name": "kongyo2"
+  },
+  "plugins": [
+    {
+      "name": "frontier-imagegen",
+      "source": "./",
+      "description": "接続した画像モデル（MCP ツールや API）で画像を生成・編集するための Agent Skill。古いモデル向けの癖（依頼の単純化、文字の回避、レイアウトの分割、タグの羅列）を抑えて用途に必要な密度でブリーフを書き、出力をブリーフと照合して直す"
+    },
+    {
+      "name": "frontier-imagegen-manual",
+      "source": "./plugins/frontier-imagegen-manual",
+      "description": "frontier-imagegen の手動呼び出し版。自動では読み込まれず、/frontier-imagegen-manual:frontier-imagegen で呼んだときだけ使う"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "frontier-imagegen",
+  "version": "1.0.0",
+  "description": "接続した画像モデル（MCP ツールや API）で画像を生成・編集するための Agent Skill。古いモデル向けの癖（依頼の単純化、文字の回避、レイアウトの分割、タグの羅列）を抑えて用途に必要な密度でブリーフを書き、出力をブリーフと照合して直す",
+  "author": {
+    "name": "kongyo2",
+    "url": "https://github.com/kongyo2"
+  },
+  "homepage": "https://github.com/kongyo2/frontier-imagegen",
+  "repository": "https://github.com/kongyo2/frontier-imagegen",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "image-generation",
+    "image-editing",
+    "prompt-engineering",
+    "mcp"
+  ]
+}
